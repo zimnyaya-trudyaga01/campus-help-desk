@@ -1,0 +1,39 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #17283a;
+  background: #edf2f6;
+  line-height: 1.5;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1120px; margin: auto; padding: 32px 24px; }
+header { padding: 2px 0 16px; }
+h1 { font-size: clamp(1.7rem, 5vw, 2.6rem); margin: 0; letter-spacing: -.035em; }
+h2 { margin: 0 0 18px; font-size: 1.3rem; }
+h3 { margin: 4px 0; line-height: 1.25; overflow-wrap: anywhere; }
+.layout { display: grid; grid-template-columns: minmax(250px, 1fr) minmax(0, 2fr); gap: 20px; align-items: start; }
+.panel { background: #fff; border: 1px solid #d8e1e8; padding: 22px; border-radius: 14px; }
+label { display: grid; gap: 5px; font-weight: 600; font-size: .91rem; }
+.stack { display: grid; gap: 14px; }
+.filters, .update { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+input, textarea, select, button { font: inherit; border-radius: 7px; padding: 8px 10px; }
+input, textarea, select { border: 1px solid #a6b6c5; background: white; color: inherit; min-width: 0; }
+textarea { resize: vertical; }
+button { cursor: pointer; background: #17486b; color: white; border: 1px solid #17486b; font-weight: 600; }
+button:hover { background: #10334d; }
+a { color: #17486b; padding: 8px 0; }
+article { padding: 16px 0 0; margin: 16px 0 0; border-top: 1px solid #d8e1e8; }
+.ticket-heading { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+.ticket-heading > div { min-width: 0; }
+.metadata { margin: 0; color: #4e6276; font-size: .87rem; }
+.description { white-space: pre-wrap; overflow-wrap: anywhere; }
+.status, .count { border-radius: 100px; padding: 4px 10px; background: #e4edf7; color: #214a70; font-size: .82rem; font-weight: 700; white-space: nowrap; }
+.in-progress { background: #fff0d0; color: #6b4401; }
+.resolved, .notice { background: #e2f3e9; color: #1c5439; }
+.notice { padding: 10px 14px; border-radius: 7px; }
+.empty { color: #4e6276; }
+@media (max-width: 740px) {
+  .layout { grid-template-columns: 1fr; }
+  main { padding: 20px 14px; }
+  .panel { padding: 16px; }
+}
